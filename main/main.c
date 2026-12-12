@@ -1,5 +1,8 @@
 /*
- * ESP32-C3 温度监控（ESP-IDF v5.x）
+ * ESP32C3_DS18B20 
+ *by ChenhaoZhang
+ *2262881823@qq.com
+ *2026.12.10
  *
  * 接线：
  *   DS18B20 VCC  -> SPIHD (GPIO12)，由 GPIO 供电，初始化后拉高
