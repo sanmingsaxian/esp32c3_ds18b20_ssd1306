@@ -1,0 +1,12 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x6 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x4004b2be
+waiting for download
+[0;32mI (8594) temp_monitor: button read: 0.00 C[0m
+[0;32mI (18609) temp_monitor: button read: 0.00 C[0m
+[0;32mI (27300) temp_monitor: button read: 0.00 C[0m
+[0;32mI (35182) temp_monitor: button read: 0.00 C[0m
+[0;32mI (41704) temp_monitor: button read: 0.00 C[0m
+[0;32mI (52301) temp_monitor: button read: 0.00 C[0m
+[0;32mI (59108) temp_monitor: button read: 0.00 C[0m

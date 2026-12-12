@@ -1,0 +1,22 @@
+menu "温度监控配置"
+
+    config APP_WIFI_SSID
+        string "WiFi SSID（留空则不联网，报警不可用）"
+        default ""
+
+    config APP_WIFI_PASSWORD
+        string "WiFi 密码"
+        default ""
+
+    config APP_ALARM_URL
+        string "报警 JSON 接收地址"
+        default "http://192.168.1.1/alarm"
+        help
+            连续 3 次采样温度高于阈值时，向该地址 POST 报警 JSON。
+            路径按你的服务器实际情况修改。
+
+    config APP_TEMP_THRESHOLD_X10
+        int "报警阈值（单位 0.1 摄氏度，-130 表示 -13.0 度）"
+        default -130
+
+endmenu

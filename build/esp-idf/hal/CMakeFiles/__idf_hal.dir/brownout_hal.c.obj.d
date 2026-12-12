@@ -1,0 +1,23 @@
+esp-idf/hal/CMakeFiles/__idf_hal.dir/brownout_hal.c.obj: \
+ /home/kali/esp-idf-v5.4.5/components/hal/brownout_hal.c \
+ /home/kali/esp-idf-v5.4.5/components/hal/esp32c3/include/hal/brownout_ll.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/lib/gcc/riscv32-esp-elf/14.2.0/include/stdbool.h \
+ /home/kali/esp-idf-v5.4.5/components/esp_common/include/esp_bit_defs.h \
+ /home/kali/esp-idf-v5.4.5/components/soc/esp32c3/register/soc/rtc_cntl_struct.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/lib/gcc/riscv32-esp-elf/14.2.0/include/stdint.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/stdint.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/machine/_default_types.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/sys/features.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/_newlib_version.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/sys/_intsup.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/sys/_stdint.h \
+ /home/kali/esp-idf-v5.4.5/components/hal/platform_port/include/hal/regi2c_ctrl.h \
+ /home/kali/esp-idf-v5.4.5/components/esp_hw_support/include/esp_private/regi2c_ctrl.h \
+ /home/kali/codes/esp/esp32c3/build/config/sdkconfig.h \
+ /home/kali/esp-idf-v5.4.5/components/esp_rom/include/esp_rom_regi2c.h \
+ /home/kali/esp-idf-v5.4.5/components/soc/esp32c3/include/soc/regi2c_defs.h \
+ /home/kali/esp-idf-v5.4.5/components/hal/include/hal/psdet_types.h \
+ /home/kali/esp-idf-v5.4.5/components/soc/esp32c3/include/soc/regi2c_brownout.h \
+ /home/kali/esp-idf-v5.4.5/components/hal/include/hal/brownout_hal.h \
+ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/lib/gcc/riscv32-esp-elf/14.2.0/include/stddef.h \
+ /home/kali/esp-idf-v5.4.5/components/soc/esp32c3/include/soc/soc_caps.h

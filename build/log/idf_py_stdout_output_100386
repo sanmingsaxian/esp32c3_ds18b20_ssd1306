@@ -1,0 +1,9 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x6 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e2
+waiting for download
+[0;32mI (4899) temp_monitor: button read: 0.00 C[0m
+[0;32mI (11596) temp_monitor: button read: 0.00 C[0m
+E BOD: Brownout detector was triggered
+

@@ -1,0 +1,2 @@
+source /home/kali/codes/esp/esp32c3/build/bootloader/gdbinit/symbols
+source /home/kali/codes/esp/esp32c3/build/bootloader/gdbinit/connect
