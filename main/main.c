@@ -38,7 +38,7 @@
 static const char *TAG = "temp_monitor";
 
 /* ---- 引脚定义 ---- */
-#define PIN_DS_POWER   12
+#define PIN_DS_POWER   12   //you can delete this
 #define PIN_DS_DATA    13
 #define PIN_OLED_SDA   3
 #define PIN_OLED_SCL   4
