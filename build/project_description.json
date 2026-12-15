@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "temp_monitor",
-    "project_version":    "1",
+    "project_version":    "710b932-dirty",
     "project_path":       "/home/kali/codes/esp/esp32c3",
     "idf_path":           "/home/kali/esp-idf-v5.4.5",
     "build_dir":          "/home/kali/codes/esp/esp32c3/build",
