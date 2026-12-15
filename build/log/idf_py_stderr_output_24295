@@ -1,6 +1,0 @@
---- esp-idf-monitor 1.11.0 on /dev/ttyACM0 115200
---- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
---- 0x400462e2: ets_delay_us in ROM
---- ERROR: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
---- Waiting for the device to reconnect..
-
